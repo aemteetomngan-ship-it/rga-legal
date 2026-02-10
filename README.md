@@ -1,0 +1,2 @@
+# rga-legal
+Legal documents (Terms of Service and Privacy Policy) for Rise Group Asia pre-launch services.
